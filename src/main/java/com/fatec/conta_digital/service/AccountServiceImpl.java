@@ -4,7 +4,6 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import com.fatec.conta_digital.model.Account;
-import com.fatec.conta_digital.model.AccountResponse;
 import com.fatec.conta_digital.model.CreateAccountRequest;
 import com.fatec.conta_digital.model.UpdateAccountRequest;
 import com.fatec.conta_digital.repository.AccountRepository;

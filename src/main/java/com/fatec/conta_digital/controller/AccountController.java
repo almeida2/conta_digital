@@ -11,11 +11,11 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.fatec.conta_digital.model.AccountResponse;
-import com.fatec.conta_digital.model.ApiResponse;
 import com.fatec.conta_digital.model.CreateAccountRequest;
 import com.fatec.conta_digital.model.UpdateAccountRequest;
+import com.fatec.conta_digital.service.AccountResponse;
 import com.fatec.conta_digital.service.AccountService;
+import com.fatec.conta_digital.service.ApiResponse;
 
 import jakarta.validation.Valid;
 

@@ -1,4 +1,4 @@
-package com.fatec.conta_digital.model;
+package com.fatec.conta_digital.service;
 
 import java.time.Instant;
 

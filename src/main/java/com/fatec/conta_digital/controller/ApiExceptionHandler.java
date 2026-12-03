@@ -11,8 +11,8 @@ import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-import com.fatec.conta_digital.model.ApiResponse;
 import com.fatec.conta_digital.service.AccountException;
+import com.fatec.conta_digital.service.ApiResponse;
 
 @RestControllerAdvice
 public class ApiExceptionHandler {

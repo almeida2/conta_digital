@@ -1,6 +1,5 @@
 package com.fatec.conta_digital.service;
 
-import com.fatec.conta_digital.model.AccountResponse;
 import com.fatec.conta_digital.model.CreateAccountRequest;
 import com.fatec.conta_digital.model.UpdateAccountRequest;
 
